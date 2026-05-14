@@ -1,0 +1,16 @@
+#box{
+    color: #2F4F4F;
+    font-family: Georgia;
+    font-style: italic;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 50px;
+    text-shadow: 5px 5px 5px #0048ff;
+    text-decoration: underline;
+    text-align: center;
+    text-transform: uppercase;
+    word-spacing: 10px;
+    letter-spacing: 20px;
+
+    
+}
