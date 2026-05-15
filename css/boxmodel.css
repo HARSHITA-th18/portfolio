@@ -1,0 +1,29 @@
+
+
+ #container{
+    height: 50vh;
+    width: 50vw;
+}
+    
+    
+    
+
+
+
+
+#box{
+    font-size: 20px;
+    height: 50%;
+    width: 50%;
+    background-color: lavender; 
+    padding-top:8%; 
+    margin:20%; 
+    border :5px solid black;
+    box-shadow:5px 5px 5px pink;
+    text-align: center;
+    
+    
+    
+    
+
+}
